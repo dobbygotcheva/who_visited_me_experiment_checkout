@@ -1,0 +1,159 @@
+{
+  "timestamp": "2026-02-05T15:52:32.681Z",
+  "uniqueProfiles": [
+    "5716706884404741397",
+    "329158973590400987",
+    "1941893962603842991",
+    "5687291479619555833",
+    "8092217267197698648",
+    "2779306827850055217",
+    "701570799443074",
+    "1426088908885297",
+    "61581620580113",
+    "Meinvorname Zweitervorname Kotainteresuvameinennachnamen",
+    "data",
+    "friends",
+    "reel",
+    "marketplace",
+    "groups",
+    "photo",
+    "stories",
+    "diana.stantcheva"
+  ],
+  "uniqueNames": [
+    {
+      "name": "Meinvorname Zweitervorname Kotainteresuvameinennachnamen",
+      "id": "61581620580113"
+    }
+  ],
+  "patternMatches": [
+    {
+      "pattern": "numeric profile IDs array",
+      "match": "[\"5716706884404741397\"]",
+      "groups": [
+        "5716706884404741397"
+      ]
+    },
+    {
+      "pattern": "numeric profile IDs array",
+      "match": "[\"329158973590400987\"]",
+      "groups": [
+        "329158973590400987"
+      ]
+    },
+    {
+      "pattern": "numeric profile IDs array",
+      "match": "[\"1941893962603842991\"]",
+      "groups": [
+        "1941893962603842991"
+      ]
+    },
+    {
+      "pattern": "numeric profile IDs array",
+      "match": "[\"5687291479619555833\"]",
+      "groups": [
+        "5687291479619555833"
+      ]
+    },
+    {
+      "pattern": "numeric profile IDs array",
+      "match": "[\"8092217267197698648\"]",
+      "groups": [
+        "8092217267197698648"
+      ]
+    },
+    {
+      "pattern": "numeric profile IDs array",
+      "match": "[\"2779306827850055217\"]",
+      "groups": [
+        "2779306827850055217"
+      ]
+    },
+    {
+      "pattern": "numeric profile IDs array",
+      "match": "[\"701570799443074\",\"200424423651082\",\"181425161904154\",\"105910932827969\",\"256002347743983\",\"63863828...",
+      "groups": [
+        "701570799443074",
+        "1426088908885297"
+      ]
+    },
+    {
+      "pattern": "actor IDs in JSON",
+      "match": "\"actor\":{\"__typename\":\"User\",\"id\":\"61581620580113\",\"name\":\"Meinvorname Zweitervorname Kotainteresuva...",
+      "groups": [
+        "61581620580113",
+        "Meinvorname Zweitervorname Kotainteresuvameinennachnamen"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/data/",
+      "groups": [
+        "data"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/friends/",
+      "groups": [
+        "friends"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/reel/",
+      "groups": [
+        "reel"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/marketplace/",
+      "groups": [
+        "marketplace"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/groups/",
+      "groups": [
+        "groups"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/photo/",
+      "groups": [
+        "photo"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/stories/",
+      "groups": [
+        "stories"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/friends/",
+      "groups": [
+        "friends"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/diana.stantcheva\"",
+      "groups": [
+        "diana.stantcheva"
+      ]
+    },
+    {
+      "pattern": "profile URLs",
+      "match": "facebook.com/diana.stantcheva\"",
+      "groups": [
+        "diana.stantcheva"
+      ]
+    }
+  ]
+}
